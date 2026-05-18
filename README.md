@@ -1,5 +1,5 @@
 # Swarm-X
-
+* This is a fictional use case scenario to assess the collective value of using a combination of data spaces and agents.
 **PoC: AI Agents managing the lifecycle of an EU Green Bond through Gaia-X Data Spaces with eIDAS-compliant Verifiable Credentials**
 
 Five autonomous agents — Project, Bond Emitter, Regulator, Auditor, and Portfolio Manager — collaborate through the Pontus-X data space to issue, approve, invest in, and monitor a €35M EU Green Bond financing a 50 MW PV solar farm.
